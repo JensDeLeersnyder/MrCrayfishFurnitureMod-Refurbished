@@ -47,9 +47,9 @@ public interface IPlatformHelper
      * Gets the burn time of an ItemStack. NeoForge has custom events, so a platform specific
      * method is required to correctly get the burn time.
      *
-     * @param type   the recipe type
-     * @param values the vanilla fuel values
-     * @param stack  the stack that is going to be burnt
+     * @param type    the recipe type
+     * @param stack   the stack that is going to be burnt
+     * @param context the loot context
      * @return the amount of time in ticks that the stack can burn for
      */
     int getBurnTime(@Nullable RecipeType<?> type, ItemStack stack, LootContext context);
